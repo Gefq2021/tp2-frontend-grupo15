@@ -1,0 +1,65 @@
+/* src/pages/JsonData/JsonData.css */
+.json-data-page {
+  padding: 80px 40px;
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.json-data-page h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-align: center;
+  color: var(--primary-color);
+}
+
+.filter-controls {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.filter-controls label {
+  font-size: 1.1rem;
+  margin-right: 10px;
+  color: var(--text-light);
+}
+
+.filter-select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--primary-color);
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
+.data-info {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--text-gray);
+}
+
+.data-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .json-data-page {
+    padding: 60px 20px;
+  }
+  
+  .data-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 1200px) {
+  .data-cards {
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  }
+}

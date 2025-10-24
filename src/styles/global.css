@@ -1,0 +1,67 @@
+/* src/styles/global.css */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto:wght@300&display=swap');
+
+:root {
+  --primary-color: #0096c7;
+  --dark-bg: #111;
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --text-light: #fff;
+  --text-gray: #ccc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--dark-bg);
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.btn {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: var(--primary-color);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn:hover {
+  background: #015875;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Media Queries Globales */
+@media (max-width: 400px) {
+  .btn {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 900px) {
+  .btn {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .btn {
+    font-size: 1.1rem;
+    padding: 12px 24px;
+  }
+}

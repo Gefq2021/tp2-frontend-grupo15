@@ -1,0 +1,183 @@
+
+[
+  {
+    "id": 1,
+    "title": "Juego de Tronos",
+    "author": "George R.R. Martin",
+    "year": 1996,
+    "type": "Libro",
+    "description": "Primer libro de la serie Canción de Hielo y Fuego",
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "title": "Choque de Reyes",
+    "author": "George R.R. Martin",
+    "year": 1998,
+    "type": "Libro",
+    "description": "Segundo libro de la serie",
+    "rating": 4.6
+  },
+  {
+    "id": 3,
+    "title": "Tormenta de Espadas",
+    "author": "George R.R. Martin",
+    "year": 2000,
+    "type": "Libro",
+    "description": "Tercer libro de la serie",
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "title": "Festín de Cuervos",
+    "author": "George R.R. Martin",
+    "year": 2005,
+    "type": "Libro",
+    "description": "Cuarto libro de la serie",
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "title": "Danza de Dragones",
+    "author": "George R.R. Martin",
+    "year": 2011,
+    "type": "Libro",
+    "description": "Quinto libro de la serie",
+    "rating": 4.4
+  },
+  {
+    "id": 6,
+    "title": "The Witcher 3: Wild Hunt",
+    "author": "CD Projekt Red",
+    "year": 2015,
+    "type": "Videojuego",
+    "description": "RPG de mundo abierto basado en los libros de Sapkowski",
+    "rating": 4.9
+  },
+  {
+    "id": 7,
+    "title": "Skyrim",
+    "author": "Bethesda",
+    "year": 2011,
+    "type": "Videojuego",
+    "description": "RPG de fantasía épica",
+    "rating": 4.8
+  },
+  {
+    "id": 8,
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "year": 1954,
+    "type": "Libro",
+    "description": "Trilogía épica de fantasía",
+    "rating": 4.9
+  },
+  {
+    "id": 9,
+    "title": "Harry Potter y la Piedra Filosofal",
+    "author": "J.K. Rowling",
+    "year": 1997,
+    "type": "Libro",
+    "description": "Primer libro de la serie Harry Potter",
+    "rating": 4.7
+  },
+  {
+    "id": 10,
+    "title": "The Last of Us",
+    "author": "Naughty Dog",
+    "year": 2013,
+    "type": "Videojuego",
+    "description": "Juego de acción y aventura post-apocalíptico",
+    "rating": 4.9
+  },
+  {
+    "id": 11,
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "type": "Libro",
+    "description": "Novela distópica clásica",
+    "rating": 4.6
+  },
+  {
+    "id": 12,
+    "title": "Fundación",
+    "author": "Isaac Asimov",
+    "year": 1951,
+    "type": "Libro",
+    "description": "Primer libro de la serie Fundación",
+    "rating": 4.5
+  },
+  {
+    "id": 13,
+    "title": "Red Dead Redemption 2",
+    "author": "Rockstar Games",
+    "year": 2018,
+    "type": "Videojuego",
+    "description": "Western de mundo abierto",
+    "rating": 4.9
+  },
+  {
+    "id": 14,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "year": 1965,
+    "type": "Libro",
+    "description": "Novela de ciencia ficción épica",
+    "rating": 4.4
+  },
+  {
+    "id": 15,
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "author": "Nintendo",
+    "year": 2017,
+    "type": "Videojuego",
+    "description": "Aventura de acción y exploración",
+    "rating": 4.9
+  },
+  {
+    "id": 16,
+    "title": "Cien años de soledad",
+    "author": "Gabriel García Márquez",
+    "year": 1967,
+    "type": "Libro",
+    "description": "Novela del realismo mágico",
+    "rating": 4.7
+  },
+  {
+    "id": 17,
+    "title": "God of War",
+    "author": "Santa Monica Studio",
+    "year": 2018,
+    "type": "Videojuego",
+    "description": "Aventura de acción mitológica nórdica",
+    "rating": 4.8
+  },
+  {
+    "id": 18,
+    "title": "Neuromante",
+    "author": "William Gibson",
+    "year": 1984,
+    "type": "Libro",
+    "description": "Novela fundacional del cyberpunk",
+    "rating": 4.3
+  },
+  {
+    "id": 19,
+    "title": "The Elder Scrolls IV: Oblivion",
+    "author": "Bethesda",
+    "year": 2006,
+    "type": "Videojuego",
+    "description": "RPG de fantasía",
+    "rating": 4.7
+  },
+  {
+    "id": 20,
+    "title": "El nombre del viento",
+    "author": "Patrick Rothfuss",
+    "year": 2007,
+    "type": "Libro",
+    "description": "Primer libro de la Crónica del asesino de reyes",
+    "rating": 4.6
+  }
+]
